@@ -37,6 +37,15 @@ publishing {
         create<MavenPublication>("signalbox") {
             from(components["java"])
             artifactId = "signalbox"
+            pom {
+                name.set("Signalbox")
+                licenses {
+                    license {
+                        name.set("MIT License")
+                        url.set("https://opensource.org/licenses/MIT")
+                    }
+                }
+            }
         }
     }
 }
